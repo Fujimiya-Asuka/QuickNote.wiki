@@ -1,0 +1,1 @@
+![](https://github.com/Fujimiya-Asuka/Picture/blob/main/QuickNoteMain.jpg)
